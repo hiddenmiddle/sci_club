@@ -238,6 +238,25 @@
       font-size: 0.92rem;
     }
 
+    .level-blind {
+      margin-top: 1.5rem;
+      background: linear-gradient(135deg, rgba(123,108,246,0.10), rgba(77,208,225,0.06));
+      border: 1px solid rgba(123,108,246,0.3);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    .level-blind .section-label { color: var(--cyan); }
+    .level-blind h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      margin-bottom: 0.6rem;
+    }
+    .level-blind p:last-child {
+      color: var(--text-dim);
+      font-size: 0.98rem;
+      max-width: 760px;
+    }
+
     /* ── CURRENT BOOK ── */
     #current-book { background: var(--bg-alt); max-width: 100%; }
     /* ── PAST BOOKS ── */
@@ -562,6 +581,11 @@
       <p>Code visualizations in Python, present proofs, build interactive demos, design problem sets. Understanding through doing.</p>
     </div>
   </div>
+  <div class="level-blind reveal">
+    <p class="section-label">// level-blind</p>
+    <h3>Come at any level</h3>
+    <p>We are a level-blind club: no exams, no target level to reach. A researcher like Vika genuinely enjoys a clear entry-level proof, and a newcomer gets to glimpse ideas far beyond what they know yet. Nothing is &ldquo;too basic&rdquo; to share and nothing is too advanced. If it caught your interest, it belongs in the meeting.</p>
+  </div>
 </section>
 
 <!-- CURRENT BOOK -->
@@ -766,6 +790,9 @@
       <a href="https://api.whatsapp.com/send/?phone=5521999942603&text=Hello%2C+I+want+to+know+how+to+join+your+Physics+Club!&type=phone_number&app_absent=0" class="btn btn-join" target="_blank" rel="noopener">Join the Club</a>
       <a href="https://instagram.com/victoriaporozova" class="btn btn-secondary" target="_blank">Follow on Instagram</a>
     </div>
+    <p style="margin-top: 1.2rem; font-size: 0.95rem; color: var(--text);">
+      Every level is welcome &mdash; we are a level-blind club.
+    </p>
     <img src="Gemini_Generated_Image_sf1z6xsf1z6xsf1z.png" alt="Vika's Physics Club" class="join-image" loading="lazy">
   </div>
 </section>
